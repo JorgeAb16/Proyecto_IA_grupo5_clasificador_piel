@@ -1,1 +1,1 @@
-# Proyecto_IA_grupo5_clasificador_piel
+# ProyectoIADetecci-nEnfermedadesPiel
